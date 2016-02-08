@@ -12,19 +12,9 @@ npm install --save yaksok
 var yaksok = require('yaksok');
 ```
 
-### API
-
-#### yaksok.Parser
-#### yaksok.Compiler
-#### yaksok.Plugin
-#### yaksok.impl.JsTargetCompiler
-#### yaksok.plugin.ConstantFolder
-#### yaksok.context.CommonContext
-
-
 ### 예제
 ```js
-var compiler = new yaksok.impl.JsTargetCompiler();
+var compiler = new yaksok.compiler.JsTargetCompiler();
 compiler.plugins.add(new yaksok.plugin.ConstantFolder({ dce: true }));
 compiler.compile(`
 
